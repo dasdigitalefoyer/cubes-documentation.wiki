@@ -1,28 +1,23 @@
 # Documentation: Cubes Project
 
-(Author: Patrick Pogscheba, date: 12/2023)
+_(Author: Patrick Pogscheba, date: 12/2023)_
 
 The Puzzle Cube project is an interactive installation for foyers, lobbies or lounges where people, espacially kids, are gathering or waiting for anything. They could run little games (single- or multiplayer) or other media applications or perhaps just videos or music.
 
-Creators & developers
+## Creators & developers
 
 The concept was developed by [FFT](https://www.fft-duesseldorf.de/de/) together with [MIREVI](https://mirevi.de/) team @HSD ([Hochschule Düsseldorf](https://www.hs-duesseldorf.de/)) which also did the whole implementation. Different artists were part of the concept teams to develop some apps for the FFT which is not scope of this documentation.
 
-Overview
+## Overview
 
 It consists of multiple interactive & interconnected cubes (~60cm x 60cm) which could run apps developed for the system. The cubes houses a small form factor PC, a sensor board, monophonic audio and a high resolution display (1920x1920) without touch powered by a battery pack.
 
 The internal sensor processing gives direct access for apps to the following events and data:
-
-rotation steps (left|right)
-
-rotation impulses (left|right)
-
-translation steps (forward|backward|left|right)
-
-moving
-
-orientation (with magnetic north reference)
+* rotation steps (left|right)
+* rotation impulses (left|right)
+* translation steps (forward|backward|left|right)
+* moving
+* orientation (with magnetic north reference)
 
 The sensorboard also delivers neighbourhood informations by NFC readers and tags on each cube side. This information is send out to the wifi network together with other informations regarding the cubes state.
 
