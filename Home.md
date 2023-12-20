@@ -1,4 +1,4 @@
-Documentation: Puzzle Cubes Project
+# Documentation: Cubes Project
 
 (Author: Patrick Pogscheba, date: 12/2023)
 
