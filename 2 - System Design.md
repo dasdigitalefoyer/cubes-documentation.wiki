@@ -32,7 +32,7 @@ There were defined some requirements for cube usage while conceptualizing some p
 
 To fulfill the requierements a basic cube housing was built with alau frames and wood plates. The size is \~60cm per side. A quadratic display is placed on top. inside the housing a small form factor computer is placed along with a sensorboard for neighbourhood and motion recognition. A digital amplifier and a mono loudspeaker was placed, too. The system is powered by a battery pack.
 
-Some more details on the housing and its interior components is shown here: [[Link Text|Cube Blueprints]]
+Some more details on the housing and its interior components is shown here: [[Blueprints|2.1 - Cube Blueprints]]
 
 #### Positional Tracking
 
