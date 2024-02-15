@@ -64,7 +64,7 @@ The main file main.py is wiring all te reactive subjects to their handlers and s
 
 A principal overview with the main datastreams inside the cube backend service:
 
-![Cube Backend data flow](.attachments.3530614/20231206.components.png)
+[[/images/20231206.components.png|Cube Backend data flow]]
 
 ## Apps
 
