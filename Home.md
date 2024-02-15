@@ -1,4 +1,4 @@
-# Documentation: Cubes Project
+# Cubes Project
 
 _(Author: Patrick Pogscheba, date: 12/2023)_
 
