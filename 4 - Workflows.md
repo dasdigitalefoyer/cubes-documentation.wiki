@@ -27,4 +27,5 @@ To operate the Puzzlecube system and develop the proper apps some workflows can 
   - sync  services  & apps
   - initialize sensorbackend
   - fine adjust volume (optional)
+  - setup neighbourhood, get tag ids and add to server config (neighbourhood.json)
 - 
